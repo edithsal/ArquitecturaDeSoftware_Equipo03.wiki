@@ -1,4 +1,68 @@
 
+**a. Patrón MVC**
+
+**i. Diagrama UML simple (clases: Modelo, Vista, Controlador).**
+
+
+
+**ii. Explicación de: ¿Qué clase(s) pertenecen al Modelo?**
+
+En el patrón MVC, el Modelo representa la lógica del juego y los datos internos.
+En este proyecto, todas las clases que manejan reglas, fichas, tablero y jugadores pertenecen al Modelo
+
+Clases del Modelo:
+* Juego
+* Jugador
+* Fichas
+* ReglasJuego
+* Tablero
+* Casilla
+* Dado
+
+`¿Por qué son Modelo?` 
+Estas clases pertenecen al Modelo porque contienen toda la lógica del parchís, incluyendo turnos, reglas, movimientos y el estado interno del tablero y jugadores. No muestran información al usuario sino que solo procesan, calculan y almacenan datos esenciales para el funcionamiento del juego
+
+
+**iii. ¿Qué clase(s) pertenecen a la Vista?**
+
+La vista son las pantallas con la que el usuario interactúa. Estas clases no procesan la lógica del juego, solo muestran información y reciben botones presionados
+
+**Clases de la Vista:**
+* PantallaInicio
+* RegistrarJugador
+* CrearPartida
+* Configuracion
+* ConfigurarJugador
+* PantallaTablero
+
+`¿Por qué son Vista?` 
+Son Vista porque representan las interfaces gráficas donde el usuario interactúa con el sistema se muestra información del juego, permiten presionar botones y envían estas acciones al controlador. No aplican reglas ni modifican estados internos, solo sirven como medio de interacción
+
+
+**iv. ¿Qué clase(s) pertenecen al Controlador? (ej: ControladorJuego)**
+
+El controlador es el intermediario entre la vista y el modelo ya que recibe las acciones del usuario mediante la vista y se comunica con el modelo
+
+**Clases del Controlador:**
+* JuegoControlador
+* JuegoConsolaControlador (por si lo ejecutas en modo consola)
+
+`¿Por qué son Controlador?`
+Son Controlador porque reciben las acciones realizadas en la Vista, como presionar Registrar, o Tirar dado, y actualizan el Modelo según corresponda. También indican a la Vista qué debe mostrar en cada momento. En pocas palabras coordinan toda la comunicación entre Vista y Modelo
+
+
+**v. JusFficación: ¿Cómo ayuda MVC a mantener bajo acoplamiento?**
+
+MVC reduce el acoplamiento porque separa el programa en tres partes que trabajan sin depender fuertemente entre sí.
+La Vista solo muestra pantallas y nunca contiene reglas del juego
+El Modelo solo guarda datos y lógica, sin saber nada de botones o interfaces
+El Controlador es el intermediario: recibe acciones del usuario, actualiza el Modelo y le dice a la Vista qué mostrar
+
+Gracias a esta separación, puedes cambiar una pantalla sin modificar la lógica del juego, o cambiar reglas sin tocar las interfaces.
+Esto hace que el programa sea más fácil de entender, mantener y ampliar sin que un cambio rompa otras partes del código
+
+
+
 **b. Patrón Dispatcher**
 
 **i. Diagrama de secuencia o flujo (opcional).**
