@@ -1,8 +1,8 @@
 
-**a. Patrón MVC**
+# **a. Patrón MVC**
 
 
-**i. Diagrama UML simple (clases: Modelo, Vista, Controlador).**
+## **i. Diagrama UML simple (clases: Modelo, Vista, Controlador).**
 
 <img width="1326" height="805" alt="image" src="https://github.com/user-attachments/assets/1f7ca781-bafb-46d6-807e-649691ef72c0" />
 
@@ -10,7 +10,7 @@
 
 
 
-**ii. Explicación de: ¿Qué clase(s) pertenecen al Modelo?**
+## **ii. Explicación de: ¿Qué clase(s) pertenecen al Modelo?**
 
 En el patrón MVC, el Modelo representa la lógica del juego y los datos internos.
 En este proyecto, todas las clases que manejan reglas, fichas, tablero y jugadores pertenecen al Modelo
@@ -29,7 +29,7 @@ Estas clases pertenecen al Modelo porque contienen toda la lógica del parchís,
 
 
 
-**iii. ¿Qué clase(s) pertenecen a la Vista?**
+## **iii. ¿Qué clase(s) pertenecen a la Vista?**
 
 La vista son las pantallas con la que el usuario interactúa. Estas clases no procesan la lógica del juego, solo muestran información y reciben botones presionados
 
@@ -46,7 +46,7 @@ Son Vista porque representan las interfaces gráficas donde el usuario interact�
 
 
 
-**iv. ¿Qué clase(s) pertenecen al Controlador? (ej: ControladorJuego)**
+## **iv. ¿Qué clase(s) pertenecen al Controlador? (ej: ControladorJuego)**
 
 El controlador es el intermediario entre la vista y el modelo ya que recibe las acciones del usuario mediante la vista y se comunica con el modelo
 
@@ -59,7 +59,7 @@ Son Controlador porque reciben las acciones realizadas en la Vista, como presion
 
 
 
-**v. JusFficación: ¿Cómo ayuda MVC a mantener bajo acoplamiento?**
+## **v. JusFficación: ¿Cómo ayuda MVC a mantener bajo acoplamiento?**
 
 MVC reduce el acoplamiento porque separa el programa en tres partes que trabajan sin depender fuertemente entre sí.
 La Vista solo muestra pantallas y nunca contiene reglas del juego
@@ -72,9 +72,9 @@ Esto hace que el programa sea más fácil de entender, mantener y ampliar sin qu
 
 
 
-**b. Patrón Dispatcher**
+# **b. Patrón Dispatcher**
 
-**i. Diagrama de secuencia o flujo (opcional).**
+## **i. Diagrama de secuencia o flujo (opcional).**
 
 <img width="1199" height="682" alt="image" src="https://github.com/user-attachments/assets/00b05768-a5bd-4118-b2ad-3a24b7630a57" />
 
@@ -82,7 +82,7 @@ Esto hace que el programa sea más fácil de entender, mantener y ampliar sin qu
 Este diagrama muestra cómo todas las acciones del jugador pasan primero por el Cliente, luego al Servidor y finalmente llegan al Dispatcher. El Dispatcher identifica el tipo de solicitud y determina qué controlador debe manejarla. A partir de esto, se ejecuta la lógica correspondiente, como lanzar el dado y actualizar el estado del juego.
 
 
-**ii. Descripción del componente Dispatcher o FrontController.**
+## **ii. Descripción del componente Dispatcher o FrontController.**
 
 El Dispatcher (o Front Controller) es un componente central del sistema que recibe todas las solicitudes del juego enviadas por los clientes (jugadores).
 Su función principal es centralizar la lógica de entrada, validar la información y redirigir los mensajes al controlador correspondiente.
@@ -103,7 +103,7 @@ Gracias a esto, el Dispatcher funciona como un punto único de entrada, mantenie
 
 
 
-**iii. Ejemplo de uso: "Cuando un jugador hace clic en Lanzar Dado….”**
+## **iii. Ejemplo de uso: "Cuando un jugador hace clic en Lanzar Dado….”**
 
 1. Jugador hace clic en el botón tirar dado() en la interfaz.
 
@@ -135,7 +135,7 @@ MensajeJuego(TiroDado, jugador, valor?)
 * Se actualiza la vista del tablero
 
 
-**iv. Beneficios: En términos de Centralización, Seguridad, Trazabilidad.**
+## **iv. Beneficios: En términos de Centralización, Seguridad, Trazabilidad.**
 
 > **Centralización**
 
