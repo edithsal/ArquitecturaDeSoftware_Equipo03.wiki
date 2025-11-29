@@ -1,12 +1,12 @@
-> #  i. Titulo del Proyecto
+#  i. Titulo del Proyecto
 
-## Proyecto Parchís 
+### Proyecto Parchís 
 
-> #  ii. Nombre del curso 
+ #  ii. Nombre del curso 
  
-## Arquitectura de Software
+### Arquitectura de Software
 
-> #  iii. Integrantes del equipo y roles asumidos)
+ #  iii. Integrantes del equipo y roles asumidos)
 
 Emmanuel Guadalupe Ruvalcaba Chaires
 * ID: 260175
@@ -28,9 +28,9 @@ Ana Lila Ibarra Gámez
 * ID: 252569
 * Rol:
 
-> # iv. Enlace al repositorio del código
+# iv. Enlace al repositorio del código
 
-## Link:
+### Link:
 
-> # v. Descripción del proyecto.
+# v. Descripción del proyecto.
 Este proyecto consiste en desarrollar un sistema que permite gestionar y controlar las funcionalidades principales del juego, asegurando que cada acción del jugador se procese de manera ordenada, segura y consistente. Se implementa una arquitectura que facilita la comunicación entre cliente y servidor, así como la administración del flujo de la partida. El objetivo es asegurar que el sistema funcione de manera confiable y ordenada, facilitando su uso para los jugadores y su mantenimiento para el equipo de desarrollo.
