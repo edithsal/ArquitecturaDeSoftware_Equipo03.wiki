@@ -6,7 +6,7 @@
 
 <img width="1326" height="805" alt="image" src="https://github.com/user-attachments/assets/1f7ca781-bafb-46d6-807e-649691ef72c0" />
 
-<img width="1317" height="753" alt="image" src="https://github.com/user-attachments/assets/eee7ef9e-a5ac-4dd2-9482-413481198f1e" />
+<img width="1317" height="634" alt="image" src="https://github.com/user-attachments/assets/44e45901-283f-42fd-9a55-fe90b24c183e" />
 
 
 
