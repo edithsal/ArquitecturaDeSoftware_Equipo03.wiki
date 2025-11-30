@@ -6,13 +6,19 @@
 
 
 # c. Descripción del estilo arquitectónico asignado
-## Estilo arquitectónico: Blackboard
+_**Estilo arquitectónico: Blackboard**_
 
 El proyecto implementa el estilo arquitectónico Blackboard, el cual se basa en una estructura central llamada pizarra (blackboard), donde los distintos módulos del sistema comparten información de forma desacoplada.
 
 En esta arquitectura, los componentes no se comunican directamente entre ellos, sino que publican mensajes en el Blackboard y otros componentes interesados se suscriben para recibir dichos mensajes. Esto permite flexibilidad, escalabilidad y bajo acoplamiento entre módulos.
 
 # d. Explicación del estilo arquitectónico asignado y cómo se aplica al proyecto
+
+**Explicación:**
+El estilo arquitectónico Blackboard organiza el sistema alrededor de una estructura central que recibe y distribuye información entre los distintos componentes. En este enfoque, los módulos no se comunican directamente entre sí, sino a través de una pizarra central, lo que permite un diseño más flexible, desacoplado y fácil de mantener. Este estilo es ideal para sistemas basados en eventos, donde múltiples componentes reaccionan a cambios en el sistema.
+
+**¿Cómo se aplica en el proyecto?**
+
 En el proyecto del juego Parchís, el patrón Blackboard se implementa mediante la clase Blackboard, que actúa como una pizarra central de eventos y mensajes del sistema.
 
 Cuando ocurre una acción importante (por ejemplo: tiro de dado, cambio de turno o movimiento de ficha), el controlador publica un mensaje en el Blackboard. A través del DispatchProtocol, los mensajes son distribuidos automáticamente a todos los módulos que estén registrados como listeners, como el controlador principal (JuegoControlador).
@@ -31,7 +37,7 @@ En lugar de tener una comunicación directa y rígida, todos los eventos pasan p
 
 # e. Componentes principales y sus responsabilidades
 
-| Componente    | Responsabilidad | Tecnología usada |
+| **Componente** | **Responsabilidad** | **Tecnología usada** |
 | ------------- | ------------- | ------------- |
 | Servidor de juego  | Controla la sincronización del juego, gestiona conexión por sockets y reenvía mensajes  | Java Sockets |
 | Cliente de juego  | Conecta al servidor, recibe eventos y envía movimientos  | Java Sockets  |
