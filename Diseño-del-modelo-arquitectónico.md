@@ -116,4 +116,23 @@ Controla el flujo general del juego.
 5. Juego coordina todas las entidades: jugadores, dado, reglas y tablero.
 6. Secuencia lógica del sistema: Juego → Jugador → Ficha → Casilla.
 
+
 # d. Reglas de negocio implementadas (P. ej: "una ficha entra con 5", "no se puede mover si está en meta").
+
+A continuación, se listan todas las reglas del juego observadas en el código:
+
+1. Una ficha solo puede salir de base usando un 5: Si la ficha está en base y el número obtenido no es 5, el movimiento es inválido.
+2. Al sacar una ficha con un 5, se coloca en la casilla inicial: La casilla inicial está definida como casillas.get(0).
+3. Una ficha no puede moverse si ya está en meta: Cuando una ficha ha llegado a meta, ya no puede desplazarse más.
+4. Si el movimiento excede la última casilla, la ficha llega directamente a meta: Cuando la suma de posición + dado supera el límite del tablero, la ficha se marca como en meta.
+5. Regla de captura: Si una ficha cae en una casilla ocupada por otra ficha:
+* La ficha ocupada regresa a su base.
+* La casilla queda libre.
+* La ficha nueva toma su lugar.
+6. Un movimiento es inválido si una ficha intenta caer sobre sí misma: Implementado en el método validarMovimiento.
+7. Un jugador puede sacar ficha si al menos una de sus fichas está en base: Regla simplificada aplicada en puedeSacarFicha.
+8. Reglas configurables (aunque todavía no se aplican completamente)
+* Forzar comer.
+* Límite de tiros con 6.
+* Salida con 5 personalizada.
+* Límite de 6 consecutivos.
