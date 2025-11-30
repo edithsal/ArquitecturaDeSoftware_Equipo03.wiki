@@ -30,7 +30,7 @@ Ana Lila Ibarra Gámez
 
 # iv. Enlace al repositorio del código
 
-### Link:
+### Link: https://github.com/edithsal/ArquitecturaDeSoftware_Equipo03.git
 
 # v. Descripción del proyecto.
 Este proyecto consiste en desarrollar un sistema que permite gestionar y controlar las funcionalidades principales del juego, asegurando que cada acción del jugador se procese de manera ordenada, segura y consistente. Se implementa una arquitectura que facilita la comunicación entre cliente y servidor, así como la administración del flujo de la partida. El objetivo es asegurar que el sistema funcione de manera confiable y ordenada, facilitando su uso para los jugadores y su mantenimiento para el equipo de desarrollo.
