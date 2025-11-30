@@ -133,6 +133,5 @@ A continuación, se listan todas las reglas del juego observadas en el código:
 7. Un jugador puede sacar ficha si al menos una de sus fichas está en base: Regla simplificada aplicada en puedeSacarFicha.
 8. Reglas configurables (aunque todavía no se aplican completamente)
 * Forzar comer.
-* Límite de tiros con 6.
 * Salida con 5 personalizada.
 * Límite de 6 consecutivos.
