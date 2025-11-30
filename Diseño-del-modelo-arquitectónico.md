@@ -116,3 +116,4 @@ Controla el flujo general del juego.
 5. Juego coordina todas las entidades: jugadores, dado, reglas y tablero.
 6. Secuencia lógica del sistema: Juego → Jugador → Ficha → Casilla.
 
+# d. Reglas de negocio implementadas (P. ej: "una ficha entra con 5", "no se puede mover si está en meta").
