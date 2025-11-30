@@ -10,23 +10,23 @@
 
 Emmanuel Guadalupe Ruvalcaba Chaires
 * ID: 260175
-* Rol:
+* Rol: Desarrollador Frontend
 
 Edith Guadalupe Ramirez Quiñones
 * ID: 253003
-* Rol:
+* Rol: Arquitecta de Software
 
 Juan Antonio Valencia Sánchez
 * ID: 253311
-* Rol:
+* Rol: Desarrollador Backend
 
 Humberto Barreras Carrizosa
 * ID: 250072
-* Rol:
+* Rol: QA y Pruebas del Sistema
 
 Ana Lila Ibarra Gámez
 * ID: 252569
-* Rol:
+* Rol: Desarrollador Backend
 
 # iv. Enlace al repositorio del código
 
