@@ -1,1 +1,107 @@
-j
+# a. Diagrama de clases UML (mínimo: Jugador, Ficha, Tablero, Dado, Partida, Turno).
+
+<img width="1268" height="1030" alt="Diagrama de Clases UML" src="https://github.com/user-attachments/assets/d07dcb4b-9b27-45c1-ab6a-a6e81de1578c" />
+
+# b. Atributos y métodos clave de cada clase. 
+
+## 1. Clase Casilla
+La clase Casilla representa una posición del tablero, cuenta con un identificador único y puede encontrarse ocupada o libre.
+
+### Atributos principales:
+• id: número entero que identifica la casilla.
+• ocupadaPor: referencia a la ficha que se encuentra en esta casilla, si existe.
+• segura: indica si la casilla es segura (en estas casillas no se puede comer).
+• esMeta: indica si esta casilla corresponde a la meta.
+
+### Métodos principales:
+• Permite verificar si la casilla está ocupada.
+• Permite obtener y asignar la ficha que la ocupa.
+• Permite marcar la casilla como segura o como parte de la meta.
+
+## 2. Clase Ficha
+La clase Ficha representa una pieza del jugador que se mueve en el tablero.
+
+### Atributos principales:
+• color: color asociado a la ficha.
+• enBase: indica si la ficha está en la base del jugador.
+• enMeta: indica si la ficha ha llegado a la meta.
+• posicion: referencia a la casilla donde se encuentra la ficha.
+
+### Métodos principales:
+• avanzar: actualiza la posición actual.
+• moverA: mueve la ficha a una casilla y marca que ha salido de la base.
+• capturar: devuelve la ficha a la base.
+• Getters y setters de estado.
+
+## 3. Clase Dado
+Representa el dado del juego.
+
+### Atributos principales:
+• valor: último valor lanzado.
+• Internamente usa un generador aleatorio.
+
+### Métodos principales:
+• lanzar: obtiene un número entre 1 y 6.
+• Métodos para obtener y actualizar el valor almacenado.
+
+
+## 4. Clase Jugador
+Representa a un jugador del sistema.
+
+### Atributos principales:
+• nombre: nombre del jugador.
+• colorFicha: color asignado a sus fichas.
+• fichas: lista de fichas que pertenecen al jugador.
+• dado: cada jugador puede lanzar su propio dado.
+
+### Métodos principales:
+• tirarDado: ejecuta un lanzamiento del dado del jugador.
+• moverFicha: mueve una ficha a una casilla dada (sin validar reglas).
+
+## 5. Clase ReglasJuego
+Contiene la lógica principal del juego y las restricciones del movimiento.
+
+### Atributos principales:
+• maxSeisConsecutivos: cantidad máxima de veces que un jugador puede obtener 6 consecutivos.
+• obligarComer: indica si, de poder comer, el movimiento debe hacerse obligatoriamente.
+• salidaCon5: indica si la salida de base se realiza exclusivamente con un 5.
+• limite3Tiros6: indica si está activa la regla de perder turno tras tres 6 consecutivos.
+
+### Métodos principales:
+• puedeMover: determina si una ficha puede moverse con el valor dado.
+• moverFicha: ejecuta el movimiento aplicando las reglas estándar.
+• aplicarReglaCaptura: gestiona la mecánica de comer fichas.
+• validarMovimiento: determina si un movimiento es válido (no caer sobre sí mismo).
+• puedeSacarFicha: verifica si un jugador tiene fichas en base y puede sacarlas.
+
+## 6. Clase Tablero
+Representa el tablero del juego y todas sus casillas.
+
+### Atributos principales:
+• Lista de casillas del tablero.
+
+### Métodos principales:
+• Permite actualizar la posición de una ficha.
+• Permite obtener una casilla a partir de un identificador.
+• Métodos para obtener o configurar la lista de casillas.
+
+## 7. Clase Juego
+Controla el flujo general del juego.
+
+### Atributos principales:
+• Lista de jugadores.
+• Referencia al jugador actual.
+• Dado del juego.
+• Conjunto de reglas del juego.
+• Referencia al tablero.
+• Índice de turno actual.
+
+### Métodos principales:
+• Agregar jugadores.
+• Iniciar el juego definiendo el primer turno.
+• Cambiar al siguiente turno.
+• Lanzar el dado global del juego.
+
+
+
+
