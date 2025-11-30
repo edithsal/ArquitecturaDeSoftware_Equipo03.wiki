@@ -1,4 +1,4 @@
-**# a. Diagrama de componentes**
+a. Diagrama de componentes
 <img width="1115" height="698" alt="Diagrama de Componentes de Juego Parchis" src="https://github.com/user-attachments/assets/4a126493-ec1f-4fca-a251-c2a340eed1f5" />
 
 b. Diagrama de despliegue
