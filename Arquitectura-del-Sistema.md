@@ -1,28 +1,47 @@
-a. Diagrama de componentes
+# a. Diagrama de componentes
 <img width="1115" height="698" alt="Diagrama de Componentes de Juego Parchis" src="https://github.com/user-attachments/assets/4a126493-ec1f-4fca-a251-c2a340eed1f5" />
 
-b. Diagrama de despliegue
+# b. Diagrama de despliegue
+<img width="1171" height="848" alt="Diagrama de Despliegue de Parchís" src="https://github.com/user-attachments/assets/82461355-bce3-4925-9ca3-33542d66a57b" />
 
 
-c. Descripción del estilo arquitectónico asignado
+# c. Descripción del estilo arquitectónico asignado
+## Estilo arquitectónico: Blackboard
 
+El proyecto implementa el estilo arquitectónico Blackboard, el cual se basa en una estructura central llamada pizarra (blackboard), donde los distintos módulos del sistema comparten información de forma desacoplada.
 
-d. Explicación del estilo arquitectónico asignado y cómo se aplica al proyecto
+En esta arquitectura, los componentes no se comunican directamente entre ellos, sino que publican mensajes en el Blackboard y otros componentes interesados se suscriben para recibir dichos mensajes. Esto permite flexibilidad, escalabilidad y bajo acoplamiento entre módulos.
 
+# d. Explicación del estilo arquitectónico asignado y cómo se aplica al proyecto
+En el proyecto del juego Parchís, el patrón Blackboard se implementa mediante la clase Blackboard, que actúa como una pizarra central de eventos y mensajes del sistema.
 
-e. Componentes principales y sus responsabilidades
+Cuando ocurre una acción importante (por ejemplo: tiro de dado, cambio de turno o movimiento de ficha), el controlador publica un mensaje en el Blackboard. A través del DispatchProtocol, los mensajes son distribuidos automáticamente a todos los módulos que estén registrados como listeners, como el controlador principal (JuegoControlador).
 
-| Componente    | R### esponsabilidad | Tecnología usada |
+Esto permite que:
+
+* El sistema sea reactivo a eventos.
+
+* Los módulos estén desacoplados (no dependen directamente unos de otros).
+
+* Se puedan agregar más módulos en el futuro sin modificar la lógica central.
+
+* El sistema mantenga un historial de eventos en tiempo real (mostrado en FrmBlackboard).
+
+En lugar de tener una comunicación directa y rígida, todos los eventos pasan por un solo canal central (Blackboard), lo cual mejora la mantenibilidad del sistema.
+
+# e. Componentes principales y sus responsabilidades
+
+| Componente    | Responsabilidad | Tecnología usada |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Servidor de juego  | Controla la sincronización del juego, gestiona conexión por sockets y reenvía mensajes  | Java Sockets |
+| Cliente de juego  | Conecta al servidor, recibe eventos y envía movimientos  | Java Sockets  |
+| Controlador de juego  | Coordina lógica del juego entre vista y modelo  | Java  |
+| Modelo del juego  | Contiene reglas, jugadores, tablero, fichas y dados  | Java  |
+| PantallaTablero  | Interfaz gráfica del usuario  | Java Swing  |
+| Blackboard  | Gestiona publicación central de mensajes  | Java  |
+| DispatchProtocol  | Distribuye mensajes del Blackboard a suscriptores  | Java  |
+| BlackboardListener  | Interfaz para módulos que escuchan eventos  | Java  |
+| MensajeJuego  | Estructura de datos para eventos de red  | Java + Gson  |
+| Servidor Socket  | Acepta clientes y retransmite mensajes  | Java  |
+| Cliente Socket  | Envía y recibe mensajes JSON  | Java  |
+| FrmBlackboard  | Visualiza los eventos en tiempo real  | Java Swing  |
