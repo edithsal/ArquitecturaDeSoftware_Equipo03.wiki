@@ -1,5 +1,5 @@
 a. Diagrama de componentes
-
+![alt](url)
 
 b. Diagrama de despliegue
 
@@ -12,8 +12,10 @@ d. Explicación del estilo arquitectónico asignado y cómo se aplica al proyect
 
 e. Componentes principales y sus responsabilidades
 
-| Componente    | Second Header | Second Header |
+| Componente    | R### esponsabilidad | Tecnología usada |
 | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
