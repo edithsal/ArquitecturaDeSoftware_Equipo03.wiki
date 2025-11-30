@@ -14,7 +14,8 @@ En esta arquitectura, los componentes no se comunican directamente entre ellos, 
 
 # d. Explicación del estilo arquitectónico asignado y cómo se aplica al proyecto
 
-**Explicación:**
+**Explicación**
+
 El estilo arquitectónico Blackboard organiza el sistema alrededor de una estructura central que recibe y distribuye información entre los distintos componentes. En este enfoque, los módulos no se comunican directamente entre sí, sino a través de una pizarra central, lo que permite un diseño más flexible, desacoplado y fácil de mantener. Este estilo es ideal para sistemas basados en eventos, donde múltiples componentes reaccionan a cambios en el sistema.
 
 **¿Cómo se aplica en el proyecto?**
