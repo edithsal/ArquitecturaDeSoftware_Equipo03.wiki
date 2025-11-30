@@ -103,5 +103,16 @@ Controla el flujo general del juego.
 * lanzarDado: Lanzar el dado global del juego.
 
 
+# c. Relaciones entre clases (asociación, composición, etc.).
 
+1. Jugador – Ficha: Cada jugador posee una lista de fichas. La relación es uno a muchos.
+2. Ficha – Casilla: Una ficha puede estar posicionada en una casilla. Es una asociación directa.
+3. Tablero – Casillas: El tablero está compuesto por casillas. Esta es una relación de composición: el tablero existe mediante su conjunto de casillas.
+4. ReglasJuego depende de:
+* Ficha
+* Casilla
+* Jugador
+* Tablero
+5. Juego coordina todas las entidades: jugadores, dado, reglas y tablero.
+6. Secuencia lógica del sistema: Juego → Jugador → Ficha → Casilla.
 
