@@ -16,6 +16,11 @@ El proyecto implementa el estilo arquitectónico Blackboard, el cual se basa en 
 
 En esta arquitectura, los componentes no se comunican directamente entre ellos, sino que publican mensajes en el Blackboard y otros componentes interesados se suscriben para recibir dichos mensajes. Esto permite flexibilidad, escalabilidad y bajo acoplamiento entre módulos.
 
+<img width="883" height="607" alt="image" src="https://github.com/user-attachments/assets/0fdc82a1-dd92-4341-b52a-f6224fa8f52d" />
+
+El diagrama muestra cómo varios jugadores (1 al 4) interactúan con un Blackboard central, el cual mantiene el estado global del juego incluyendo el tablero, los jugadores, el dado, el turno actual y las reglas. Cada jugador cuenta con sus propios módulos de Controlador (C), Vista (V) y Modelo (M), los cuales consultan (Get) y actualizan (Write) el Blackboard para sincronizar sus acciones con el resto del sistema. De esta forma, todos los jugadores comparten un mismo estado cohesivo del juego, garantizando que los cambios realizados por cualquiera de ellos se reflejen en los demás a través de operaciones de lectura y escritura sobre el Blackboard.
+
+
 # d. Explicación del estilo arquitectónico asignado y cómo se aplica al proyecto
 
 **Explicación**
