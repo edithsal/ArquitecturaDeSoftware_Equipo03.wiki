@@ -1,9 +1,13 @@
 # a. Diagrama de componentes
 <img width="1115" height="698" alt="Diagrama de Componentes de Juego Parchis" src="https://github.com/user-attachments/assets/4a126493-ec1f-4fca-a251-c2a340eed1f5" />
 
+El diagrama de componentes muestra la arquitectura del sistema organizada en los módulos Vista, Controlador, Modelo, Blackboard y Red/Comunicación, que colaboran para manejar la interfaz, la lógica del juego y la comunicación externa. La Vista se conecta con el Controlador, que coordina las acciones y se comunica con el Modelo para gestionar el estado del juego, utilizando además el Blackboard para el intercambio de eventos y el módulo de Red para enviar y recibir información entre clientes.
+
 # b. Diagrama de despliegue
 <img width="1171" height="848" alt="Diagrama de Despliegue de Parchís" src="https://github.com/user-attachments/assets/82461355-bce3-4925-9ca3-33542d66a57b" />
 
+
+El diagrama de despliegue muestra cómo el sistema se distribuye entre dos nodos: Servidor (Jugador 1) y Cliente (Jugador 2), conectados mediante una comunicación TCP/IP. Ambos nodos contienen los mismos componentes principales como FrmBlackboard, Blackboard, Juego, ReglasJuego, Tablero, JuegoControlador y PantallaTablero permitiendo que cada jugador ejecute su propia instancia del juego. El servidor y el cliente intercambian mensajes a través del DispatchProtocol, enviando la información del Blackboard por la red para sincronizar el estado del juego entre ambas máquinas.
 
 # c. Descripción del estilo arquitectónico asignado
 _**Estilo arquitectónico: Blackboard**_
