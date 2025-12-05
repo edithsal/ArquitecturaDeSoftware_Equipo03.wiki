@@ -1,5 +1,6 @@
 # a. Diagrama de componentes
-<img width="1115" height="698" alt="Diagrama de Componentes de Juego Parchis" src="https://github.com/user-attachments/assets/4a126493-ec1f-4fca-a251-c2a340eed1f5" />
+<img width="1106" height="712" alt="image" src="https://github.com/user-attachments/assets/c92c3418-3736-4e28-8d4c-fa167ca39101" />
+
 
 El diagrama de componentes muestra la arquitectura del sistema organizada en los módulos Vista, Controlador, Modelo, Blackboard y Red/Comunicación, que colaboran para manejar la interfaz, la lógica del juego y la comunicación externa. La Vista se conecta con el Controlador, que coordina las acciones y se comunica con el Modelo para gestionar el estado del juego, utilizando además el Blackboard para el intercambio de eventos y el módulo de Red para enviar y recibir información entre clientes.
 
