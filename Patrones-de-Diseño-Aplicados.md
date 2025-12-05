@@ -4,9 +4,10 @@
 
 ## **i. Diagrama UML simple (clases: Modelo, Vista, Controlador).**
 
-<img width="1326" height="805" alt="image" src="https://github.com/user-attachments/assets/1f7ca781-bafb-46d6-807e-649691ef72c0" />
+<img width="1547" height="717" alt="image" src="https://github.com/user-attachments/assets/01e1d77a-1058-4214-9fb9-c99d565e1593" />
 
-<img width="1317" height="634" alt="image" src="https://github.com/user-attachments/assets/44e45901-283f-42fd-9a55-fe90b24c183e" />
+<img width="1509" height="584" alt="image" src="https://github.com/user-attachments/assets/9d039bdc-f8d3-4447-9bdb-b5150ba7deca" />
+
 
 
 
